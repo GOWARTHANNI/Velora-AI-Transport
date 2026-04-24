@@ -1,0 +1,46 @@
+# velora/pubspec.yaml
+# ─────────────────────────────────────────────────────────────────────────────
+# Add these dev_dependencies to the EXISTING pubspec.yaml inside velora/
+# Do NOT replace the whole file — merge the dev_dependencies section only.
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: velora_app
+description: VELORA - Innovation & Elegance. A stunning Flutter authentication app.
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.6.0
+  speech_to_text: ^7.3.0
+  provider: ^6.0.0
+  flutter_sound: ^9.0.0
+  permission_handler: ^11.3.1
+  record: ^6.2.0
+  path_provider: ^2.1.5
+  http_parser: ^4.1.2
+  just_audio: ^0.9.18
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter           # built-in: WidgetTester, pumpWidget, find, expect
+
+  flutter_lints: ^3.0.0   # lint rules
+  permission_handler_platform_interface: ^4.2.0
+
+  # ── Mocking & faking ────────────────────────────────────────────────────
+  mockito: ^5.4.4          # Mock classes for Dart (used with build_runner)
+  build_runner: ^2.4.8  
+
+  # ── Integration tests ────────────────────────────────────────────────────
+  integration_test:
+    sdk: flutter            # drives the real app on a device/emulator
+
+flutter:
+  uses-material-design: true

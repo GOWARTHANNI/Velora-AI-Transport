@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+__pycache__/connect.cpython-311.pycvenv/
+.env
+.coverage
+htmlcov/
+.pytest_cache/
+.benchmarks/
+*.xml
+coverage.xml
+
+app/__pycache__/
+app/api/__pycache__/
+app/models/__pycache__/
+app/services/models/__pycache__/
